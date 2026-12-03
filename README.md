@@ -134,20 +134,17 @@ A curated list of the best open-source background screening & verification softw
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global employment background screening market is valued at approximately **$7.2B–$8.2B (2025–2026)**—with the background check software segment alone accounting for **$4.8B–$5.3B**—and is projected to grow at a 7%–11% CAGR. The sector exhibits a **dual structure**: **moderately concentrated / oligopolistic at the enterprise tier** (led by First Advantage/Sterling, HireRight, and Checkr), while **highly fragmented at the regional and SMB level** (with ~1,600+ small agencies in the U.S. alone).
 
-* [Gusto Background Checks](https://gusto.com) - Integrated pre-employment screening inside Gusto HR/Payroll allowing employers to order criminal background checks, track candidate progress, and sync onboarding automatically.
-
-* [Checkr](https://checkr.com) - Modern, AI-powered background check platform offering fast criminal record searches, MVR driving checks, employment/education verification, continuous monitoring, and developer APIs.
-
-* [Sterling (First Advantage)](https://sterlingcheck.com) - Global enterprise identity and background screening provider offering criminal checks, biometric identity verification, drug/health screening, and industry-specific compliance.
-
-* [HireRight](https://hireright.com) - Global background screening, employment/education verification, drug testing, and Form I-9 compliance platform operating across 200+ countries and territories.
-
-* [GoodHire (Checkr)](https://goodhire.com) - User-friendly employment background screening service tailored for SMBs featuring built-in FCRA adverse-action workflows, mobile candidate portals, and ATS integrations.
-
-* [Certn](https://certn.co) - Global background screening and identity verification platform delivering fast criminal record checks, Softcheck™ credit reports, biometric ID verification, and automated reference checks.
-
-* [First Advantage](https://fadv.com) - Enterprise human capital screening and digital identity company providing global background checks, continuous criminal monitoring, fleet/driver screening, and RightID.
-
-* [Accurate Background](https://accurate.com) - Automated global workforce screening platform offering criminal background checks, employment/credential verification, drug testing, and continuous monitoring.
+| Platform | Description | Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Gusto Background Checks](https://gusto.com) | Integrated pre-employment screening inside Gusto HR/Payroll allowing employers to order criminal background checks, track candidate progress, and sync onboarding automatically. | **$49/mo + $6/person/mo** (Simple) or **$80/mo + $12/person/mo** (Plus), plus **$29.99+/check** via Checkr integration | Free account setup & interactive dashboard demo; no monthly fee until first payroll run (no free background checks) | **~$9.3B valuation**; **>$1B ARR** |
+| [Checkr](https://checkr.com) | Modern, AI-powered background check platform offering fast criminal record searches, MVR driving checks, employment/education verification, continuous monitoring, and developer APIs. | **$29.99/check** (Basic+), **$54.99/check** (Essential), **$89.99/check** (Complete) | No free trial or free business checks (free candidate-facing Checkr Profiles only; sales demo on request) | **~$5B valuation**; **>$800M ARR** |
+| [First Advantage](https://fadv.com) | Enterprise human capital screening and digital identity company providing global background checks, continuous criminal monitoring, fleet/driver screening, and RightID. | **Quote-only** enterprise contracts (pay-per-check/volume-based; no public list price) | No free trial or free tier (custom sales demo only; regulated FCRA/court fees apply) | **~$1.57B annual revenue** (post-Sterling merger; $2.2B Sterling acquisition) |
+| [Sterling (First Advantage)](https://sterlingcheck.com) | Global enterprise identity and background screening provider offering criminal checks, biometric identity verification, drug/health screening, and industry-specific compliance. | **Quote-only** enterprise contracts (custom volume/industry pricing; no public list price) | No free trial or free tier (custom sales demo only; regulated FCRA/court fees apply) | **Acquired by First Advantage for ~$2.2B** (combined ~$1.57B revenue) |
+| [HireRight](https://hireright.com) | Global background screening, employment/education verification, drug testing, and Form I-9 compliance platform operating across 200+ countries and territories. | **Quote-only** enterprise contracts; self-serve SMB via backgroundchecks.com from **$29.99–$39.95+/check** | No free trial or free tier (sales demo only; regulated FCRA/court fees apply) | **~$1.65B take-private valuation**; **~$722M–$738M annual revenue** |
+| [GoodHire (Checkr)](https://goodhire.com) | User-friendly employment background screening service tailored for SMBs featuring built-in FCRA adverse-action workflows, mobile candidate portals, and ATS integrations. | **$29.99/check** (Basic), **$54.99/check** (Standard), **$79.99/check** (Premium) + pass-through court fees | No free trial or free tier (sales demo/consultation only) | **Acquired by Checkr for ~$400M** (part of Checkr's ~$5B valuation) |
+| [Certn](https://certn.co) | Global background screening and identity verification platform delivering fast criminal record checks, Softcheck™ credit reports, biometric ID verification, and automated reference checks. | Pay-as-you-go from **~$24.99 CAD/check** (Basic Criminal), **~$4.99 CAD** (OneID), **$13–$30+ CAD** (Credit/Edu/Emp) | No time-gated free trial; occasional **"first check free"** promo for new business sign-ups | **~$250M–$500M est. valuation**; **~$30M–$50M+ est. ARR** |
+| [Accurate Background](https://accurate.com) | Automated global workforce screening platform offering criminal background checks, employment/credential verification, drug testing, and continuous monitoring. | **Quote-only** enterprise contracts (custom platform/service fees + pass-through court fees) | No self-service free trial or free tier (free sales demo only) | **~$115M est. annual revenue** (PE-backed by Apax Digital) |
