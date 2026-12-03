@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#0a192f"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#a5f3fc"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <linearGradient id="scanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.6"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="220" rx="14" fill="url(#bgGrad)"/>
+  <rect width="900" height="220" rx="14" fill="url(#grid)"/>
+
+  <!-- Ambient glowing orbs (background layer) -->
+  <circle cx="130" cy="50" r="90" fill="#2563eb" opacity="0.12">
+    <animate attributeName="r" values="85;100;85" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="770" cy="170" r="100" fill="#06b6d4" opacity="0.10">
+    <animate attributeName="r" values="95;115;95" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Dynamic scanning line (background layer) -->
+  <rect x="0" y="0" width="900" height="3" fill="url(#scanGrad)">
+    <animateTransform attributeName="transform" type="translate" from="0 10" to="0 210" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Decorative verification network nodes (left & right edges, behind text) -->
+  <g stroke="#38bdf8" stroke-width="1.2" opacity="0.25" fill="none">
+    <line x1="55" y1="60" x2="115" y2="110"/>
+    <line x1="115" y1="110" x2="65" y2="165"/>
+    <line x1="845" y1="55" x2="790" y2="110"/>
+    <line x1="790" y1="110" x2="840" y2="165"/>
+  </g>
+  <g fill="#38bdf8" opacity="0.45">
+    <circle cx="55" cy="60" r="4">
+      <animate attributeName="opacity" values="0.25;0.8;0.25" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="115" cy="110" r="5">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="65" cy="165" r="4">
+      <animate attributeName="opacity" values="0.25;0.8;0.25" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="845" cy="55" r="4">
+      <animate attributeName="opacity" values="0.25;0.8;0.25" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="790" cy="110" r="5">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="840" cy="165" r="4">
+      <animate attributeName="opacity" values="0.25;0.8;0.25" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle -->
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="450" y="92" font-size="30" font-weight="800" fill="url(#titleGrad)" letter-spacing="0.5">
+      Awesome Background Screening &amp; Verification
+    </text>
+    <text x="450" y="130" font-size="14.5" font-weight="400" fill="#cbd5e1" letter-spacing="0.3">
+      Open-Source KYC, AML, Sanctions, Identity OCR, Verifiable Credentials, OSINT &amp; SaaS
+    </text>
+    <!-- Subtle feature pills in foreground below subtitle -->
+    <g transform="translate(215, 152)" font-size="11.5" font-weight="600">
+      <rect x="0" y="0" width="105" height="24" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="52.5" y="16" fill="#e0f2fe">KYC / AML</text>
+
+      <rect x="120" y="0" width="115" height="24" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="177.5" y="16" fill="#e0f2fe">ID &amp; Biometrics</text>
+
+      <rect x="250" y="0" width="105" height="24" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="302.5" y="16" fill="#e0f2fe">OSINT &amp; DID</text>
+
+      <rect x="370" y="0" width="100" height="24" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45"/>
+      <text x="420" y="16" fill="#e0f2fe">SaaS Pricing</text>
+    </g>
+  </g>
+</svg>
